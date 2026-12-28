@@ -1,0 +1,13 @@
+.sh { display: grid; gap: 1.25rem; margin-bottom: clamp(2.5rem, 1.8rem + 2vw, 4rem); }
+.sh__index { margin-bottom: 1.1rem; }
+.sh__title { max-width: 20ch; }
+.sh__intro { color: var(--muted); max-width: 54ch; font-size: var(--fs-lede); line-height: 1.6; }
+.sh--split { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: var(--gutter); align-items: end; }
+.sh--split .sh__intro { padding-bottom: 0.35rem; }
+.sh--light .sh__title { color: #fff; }
+.sh--light .sh__intro { color: rgb(255 255 255 / 0.72); }
+.sh--light .index { color: rgb(255 255 255 / 0.6); }
+.sh--light .index b { color: var(--green-300); }
+@media (max-width: 900px) {
+  .sh--split { grid-template-columns: minmax(0, 1fr); gap: 1.25rem; }
+}

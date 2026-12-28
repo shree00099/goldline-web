@@ -1,0 +1,48 @@
+/* ── Full closer ── */
+.cta { padding-block: var(--space-section); }
+.cta__grid {
+  display: grid;
+  grid-template-columns: minmax(0, 7fr) minmax(0, 4fr);
+  gap: clamp(2rem, 1rem + 5vw, 6rem);
+  align-items: end;
+  padding-top: clamp(2rem, 1.5rem + 2vw, 3rem);
+  border-top: 2px solid var(--ink);
+}
+.cta__title { font-size: var(--fs-h1); line-height: 1.04; letter-spacing: -0.034em; max-width: 15ch; }
+.cta__text { margin-top: 1.5rem; font-size: var(--fs-lede); color: var(--muted); max-width: 44ch; }
+.cta__actions { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 2.25rem; }
+.cta__facts { margin: 0; }
+.cta__facts > div {
+  display: grid;
+  grid-template-columns: 5.5rem minmax(0, 1fr);
+  align-items: baseline;
+  padding: 1.1rem 0;
+  border-bottom: 1px solid var(--line);
+}
+.cta__facts > div:first-child { border-top: 1px solid var(--line); }
+.cta__facts dt { display: inline-flex; align-items: center; gap: 0.5rem; font-size: var(--fs-micro); color: var(--muted); }
+.cta__facts dt svg { color: var(--green-600); }
+.cta__facts dd { margin: 0; font-weight: 600; color: var(--ink); word-break: break-word; }
+.cta__facts a:hover { color: var(--green-700); }
+
+/* ── Compact strip ── */
+.cta-strip { background: var(--bg-soft); border-top: 1px solid var(--line); }
+.cta-strip__inner {
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+  gap: 1.5rem 3rem;
+  padding-block: clamp(2.5rem, 2rem + 2vw, 3.75rem);
+}
+.cta-strip__title { font-size: clamp(1.45rem, 1.15rem + 1vw, 2rem); letter-spacing: -0.024em; max-width: 26ch; }
+.cta-strip__text { margin-top: 0.5rem; color: var(--muted); font-size: var(--fs-small); max-width: 52ch; }
+.cta-strip__actions { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem 1.75rem; }
+.cta-strip__phone { display: inline-flex; align-items: center; gap: 0.5rem; font-weight: 600; color: var(--ink); }
+.cta-strip__phone svg { color: var(--green-600); }
+.cta-strip__phone:hover { color: var(--green-700); }
+
+@media (max-width: 900px) {
+  .cta__grid { grid-template-columns: minmax(0, 1fr); align-items: start; }
+}
+@media (max-width: 480px) {
+  .cta__actions .btn, .cta-strip__actions .btn { width: 100%; }
+  .cta-strip__actions { width: 100%; }
+}
